@@ -1,0 +1,4 @@
+Python 3.13.5, NumPy 2.1.3, file DE421_ucas/build/JPLEPH
+PASS calendar, units, array shape, scalar/batch, invalid inputs
+PASS testpo.421: 36 matching position components, max 2.22e-16 AU
+PASS pyerfa 2.0.1.5: 27760 epochs, max time difference 8.4270 us

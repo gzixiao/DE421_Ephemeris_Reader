@@ -1,0 +1,8 @@
+GNU Fortran (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Python 3.12.3, NumPy 1.26.4, file DE421_ucas/build/JPLEPH
+PASS calendar, units, array shape, scalar/batch, invalid inputs
+PASS testpo.421: 36 matching position components, max 2.22e-16 AU
+PASS DPLEPH: 12146 epochs, max component difference (km) Sun 5.96e-08, Moon 3.783e-10
+2025-03-14 07:00:00 TT   geocentric XYZ (km)
+Sun 147802163.066262 -15214083.505741 -6595985.730892
+Moon -399017.739555 40020.830559 19760.371301
